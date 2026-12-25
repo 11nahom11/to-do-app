@@ -1,6 +1,17 @@
-# to-do-app
-I partially used Artificial Intelligence (AI) during the development of this Todo Application. AI was used as an assisting tool to help understand certain Flutter and Dart concepts, provide guidance on code structure, and troubleshoot some programming challenges.
+### AI Usage Declaration
 
-However, AI was not used to complete the entire project independently. I was involved in reviewing, understanding, modifying, and testing the code to ensure that the application worked as expected.
+**AI Usage: Partially Used**
 
-Justification: I used AI to support my learning process, improve my problem-solving skills, and save time when dealing with unfamiliar concepts. My purpose was to use AI as a learning assistant rather than depending entirely on it to develop the application.
+AI assistance was used for the following parts of the application:
+
+- Generation of one widget and its corresponding Scaffold-based UI structure.
+
+The following components were implemented independently without AI assistance:
+
+- Class definitions and creation.
+- Inheritance using `extends`, including `ChangeNotifier`, `StatelessWidget`, `StatefulWidget`, and `State`.
+- Polymorphism and method overriding, including methods such as `build()` and `createState()`.
+
+**Statement of Declaration:**
+
+I used AI assistance on widget and its associated Scaffold-based UI structure. All class definitions, inheritance relationships, and polymorphic implementations within the application were developed independently by me without AI assistance. I also reviewed, tested, and verified the AI-generated code to ensure it was properly understood and correctly integrated into the application.
